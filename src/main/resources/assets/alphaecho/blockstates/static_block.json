@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "alphaecho:block/static_block"
+    }
+  }
+}

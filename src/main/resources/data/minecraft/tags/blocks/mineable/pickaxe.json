@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "alphaecho:alpha_brick",
+    "alphaecho:alpha_cobble",
+    "alphaecho:corrupted_stone",
+    "alphaecho:static_block"
+  ]
+}

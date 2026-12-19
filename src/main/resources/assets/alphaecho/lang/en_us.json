@@ -1,0 +1,10 @@
+{
+  "itemGroup.alphaecho.main": "Alpha Echo",
+  "block.alphaecho.alpha_brick": "Alpha Brick",
+  "block.alphaecho.alpha_cobble": "Alpha Cobblestone",
+  "block.alphaecho.alpha_planks": "Alpha Planks",
+  "block.alphaecho.corrupted_stone": "Pale Stone",
+  "block.alphaecho.static_block": "Static Block",
+  "item.alphaecho.echo_log": "Old Tape (1.0.16_02)",
+  "item.alphaecho.echo_log.desc": "\"...the fog hasn't lifted in three days...\""
+}
